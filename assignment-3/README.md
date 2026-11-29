@@ -17,8 +17,8 @@ assignment-3/
 
 **Pima Indians Diabetes Database** from the National Institute of Diabetes and Digestive and Kidney Diseases. It contains 768 female patients of Pima Indian heritage, aged 21 and over.
 
-- Original source (Kaggle / UCI): https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database
-- File used (raw CSV): https://raw.githubusercontent.com/jbrownlee/Datasets/master/pima-indians-diabetes.data.csv (a header row was added)
+- Download URL (raw CSV, used here): https://raw.githubusercontent.com/jbrownlee/Datasets/master/pima-indians-diabetes.data.csv (a header row was added)
+- Dataset description (OpenML): https://www.openml.org/d/37
 
 | Feature | Meaning |
 |---|---|
