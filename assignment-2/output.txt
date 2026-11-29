@@ -1,0 +1,199 @@
+===== Schema (raw) =====
+root
+ |-- TransactionID: string (nullable = true)
+ |-- ProductName: string (nullable = true)
+ |-- Category: string (nullable = true)
+ |-- StoreLocation: string (nullable = true)
+ |-- QuantitySold: string (nullable = true)
+ |-- UnitPrice: string (nullable = true)
+ |-- TransactionDate: string (nullable = true)
+Rows: 200, Columns: 7
++-------------+-----------------+--------------+-------------+------------+---------+---------------+
+|TransactionID|ProductName      |Category      |StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+-----------------+--------------+-------------+------------+---------+---------------+
+|T0001        |Laptop           |Electronics   |Delhi        |3           |55000    |2026-04-08     |
+|T0002        |Bluetooth Speaker|Electronics   |Mumbai       |1           |3500     |2026-10-14     |
+|T0003        |Laptop           |Electronics   |Chennai      |2           |55000    |2026-04-17     |
+|T0004        |Bluetooth Speaker|Electronics   |Delhi        |2           |3500     |2026-09-14     |
+|T0005        |Dinner Set       |Home & Kitchen|Delhi        |3           |2400     |2026-01-25     |
+|T0006        |Pressure Cooker  |Home & Kitchen|Bengaluru    |3           |1800     |2026-03-07     |
+|T0007        |Laptop           |Electronics   |Bengaluru    |4           |55000    |2026-02-12     |
+|T0008        |Scala Programming|Books         |NULL         |1           |650      |2026-08-18     |
+|T0009        |Mixer Grinder    |Home & Kitchen|Kolkata      |5           |3200     |2026-05-27     |
+|T0010        |Scala Programming|Books         |Mumbai       |5           |650      |2026-04-23     |
++-------------+-----------------+--------------+-------------+------------+---------+---------------+
+only showing top 10 rows
+===== Missing values per column =====
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|TransactionID|ProductName|Category|StoreLocation|QuantitySold|UnitPrice|TransactionDate|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+|            0|          1|       1|            1|           1|        1|              1|
++-------------+-----------+--------+-------------+------------+---------+---------------+
+===== Missing or invalid rows (10) - removed before analysis =====
++-------------+-----------------+--------------+-------------+------+--------+----------+
+|TransactionID|ProductName      |Category      |StoreLocation|rawQty|rawPrice|rawDate   |
++-------------+-----------------+--------------+-------------+------+--------+----------+
+|T0008        |Scala Programming|Books         |NULL         |1     |650     |2026-08-18|
+|T0020        |Novel            |Books         |Chennai      |NULL  |350     |2026-10-14|
+|T0034        |Jacket           |Clothing      |Chennai      |4     |NULL    |2026-06-15|
+|T0049        |Tea 250g         |Groceries     |Kolkata      |-2    |280     |2026-09-22|
+|T0062        |NULL             |Books         |Kolkata      |3     |350     |2026-10-26|
+|T0078        |Pressure Cooker  |Home & Kitchen|Mumbai       |3     |-100    |2026-04-08|
+|T0096        |Dinner Set       |Home & Kitchen|Kolkata      |1     |2400    |2026-13-45|
+|T0121        |Bluetooth Speaker|Electronics   |Bengaluru    |abc   |3500    |2026-08-23|
+|T0151        |Novel            |NULL          |Chennai      |1     |350     |2026-03-05|
+|T0182        |Mixer Grinder    |Home & Kitchen|Pune         |4     |3200    |NULL      |
++-------------+-----------------+--------------+-------------+------+--------+----------+
+Clean rows: 190
+root
+ |-- TransactionID: string (nullable = true)
+ |-- ProductName: string (nullable = true)
+ |-- Category: string (nullable = true)
+ |-- StoreLocation: string (nullable = true)
+ |-- QuantitySold: integer (nullable = true)
+ |-- UnitPrice: double (nullable = true)
+ |-- TransactionDate: date (nullable = true)
+===== Total sales amount per transaction =====
++-------------+-----------------+--------------+-------------+------------+---------+---------------+-----------+
+|TransactionID|      ProductName|      Category|StoreLocation|QuantitySold|UnitPrice|TransactionDate|TotalAmount|
++-------------+-----------------+--------------+-------------+------------+---------+---------------+-----------+
+|        T0001|           Laptop|   Electronics|        Delhi|           3|  55000.0|     2026-04-08|   165000.0|
+|        T0002|Bluetooth Speaker|   Electronics|       Mumbai|           1|   3500.0|     2026-10-14|     3500.0|
+|        T0003|           Laptop|   Electronics|      Chennai|           2|  55000.0|     2026-04-17|   110000.0|
+|        T0004|Bluetooth Speaker|   Electronics|        Delhi|           2|   3500.0|     2026-09-14|     7000.0|
+|        T0005|       Dinner Set|Home & Kitchen|        Delhi|           3|   2400.0|     2026-01-25|     7200.0|
+|        T0006|  Pressure Cooker|Home & Kitchen|    Bengaluru|           3|   1800.0|     2026-03-07|     5400.0|
+|        T0007|           Laptop|   Electronics|    Bengaluru|           4|  55000.0|     2026-02-12|   220000.0|
+|        T0009|    Mixer Grinder|Home & Kitchen|      Kolkata|           5|   3200.0|     2026-05-27|    16000.0|
+|        T0010|Scala Programming|         Books|       Mumbai|           5|    650.0|     2026-04-23|     3250.0|
+|        T0011|       Smartphone|   Electronics|        Delhi|           3|  22000.0|     2026-02-28|    66000.0|
++-------------+-----------------+--------------+-------------+------------+---------+---------------+-----------+
+only showing top 10 rows
+===== Total revenue by category =====
++--------------+---------+------------+
+|Category      |Revenue  |Transactions|
++--------------+---------+------------+
+|Electronics   |2866500.0|39          |
+|Home & Kitchen|360400.0 |47          |
+|Clothing      |190712.0 |31          |
+|Groceries     |141539.0 |36          |
+|Books         |64110.0  |37          |
++--------------+---------+------------+
+===== Top 5 best-selling products =====
++---------------+---------+--------+
+|ProductName    |UnitsSold|Revenue |
++---------------+---------+--------+
+|Tea 250g       |77       |21560.0 |
+|Olive Oil 1L   |71       |63829.0 |
+|Rice 5kg       |67       |30150.0 |
+|Mixer Grinder  |62       |198400.0|
+|Pressure Cooker|50       |90000.0 |
++---------------+---------+--------+
+===== Location-wise revenue =====
++-------------+--------+
+|StoreLocation|Revenue |
++-------------+--------+
+|Bengaluru    |808634.0|
+|Delhi        |806728.0|
+|Mumbai       |623055.0|
+|Pune         |599529.0|
+|Chennai      |491799.0|
+|Kolkata      |293516.0|
++-------------+--------+
+===== Transactions with total amount > 10,000 =====
+Count: 49
++-------------+-----------+-----------+-------------+------------+---------+---------------+-----------+
+|TransactionID|ProductName|Category   |StoreLocation|QuantitySold|UnitPrice|TransactionDate|TotalAmount|
++-------------+-----------+-----------+-------------+------------+---------+---------------+-----------+
+|T0052        |Laptop     |Electronics|Chennai      |5           |55000.0  |2026-08-17     |275000.0   |
+|T0147        |Laptop     |Electronics|Delhi        |5           |55000.0  |2026-05-23     |275000.0   |
+|T0007        |Laptop     |Electronics|Bengaluru    |4           |55000.0  |2026-02-12     |220000.0   |
+|T0114        |Laptop     |Electronics|Pune         |4           |55000.0  |2026-03-28     |220000.0   |
+|T0030        |Laptop     |Electronics|Mumbai       |3           |55000.0  |2026-05-08     |165000.0   |
+|T0068        |Laptop     |Electronics|Bengaluru    |3           |55000.0  |2026-03-21     |165000.0   |
+|T0001        |Laptop     |Electronics|Delhi        |3           |55000.0  |2026-04-08     |165000.0   |
+|T0070        |Laptop     |Electronics|Bengaluru    |2           |55000.0  |2026-09-02     |110000.0   |
+|T0119        |Laptop     |Electronics|Mumbai       |2           |55000.0  |2026-04-27     |110000.0   |
+|T0003        |Laptop     |Electronics|Chennai      |2           |55000.0  |2026-04-17     |110000.0   |
++-------------+-----------+-----------+-------------+------------+---------+---------------+-----------+
+only showing top 10 rows
+===== Grouping, aggregation, sorting and filtering: category x location with revenue > 50,000 =====
++--------------+-------------+--------+------------------+
+|Category      |StoreLocation|Revenue |AvgQty            |
++--------------+-------------+--------+------------------+
+|Clothing      |Bengaluru    |57482.0 |2.5714285714285716|
+|Electronics   |Delhi        |732500.0|2.8               |
+|Electronics   |Bengaluru    |672500.0|3.2222222222222223|
+|Electronics   |Mumbai       |503000.0|2.2222222222222223|
+|Electronics   |Pune         |455000.0|3.3333333333333335|
+|Electronics   |Chennai      |385000.0|3.5               |
+|Electronics   |Kolkata      |118500.0|2.6666666666666665|
+|Home & Kitchen|Kolkata      |91600.0 |3.3               |
+|Home & Kitchen|Pune         |69200.0 |2.8               |
+|Home & Kitchen|Chennai      |64800.0 |3.375             |
+|Home & Kitchen|Delhi        |54000.0 |3.142857142857143 |
++--------------+-------------+--------+------------------+
+===== Monthly revenue =====
++-------+--------+
+|  Month| Revenue|
++-------+--------+
+|2026-01| 37663.0|
+|2026-02|420767.0|
+|2026-03|609750.0|
+|2026-04|598433.0|
+|2026-05|756019.0|
+|2026-06| 71484.0|
+|2026-07| 78834.0|
+|2026-08|397468.0|
+|2026-09|285623.0|
+|2026-10|367220.0|
++-------+--------+
+===== RDD vs DataFrame: revenue by category =====
+RDD result       ( 104 ms): Electronics=2866500, Home & Kitchen=360400, Clothing=190712, Groceries=141539, Books=64110
+DataFrame result ( 374 ms): Electronics=2866500, Home & Kitchen=360400, Clothing=190712, Groceries=141539, Books=64110
+RDD: plain JVM objects, no schema, the lambdas are a black box to Spark, so no optimisation.
+DataFrame: has a schema, Catalyst optimises the plan and Tungsten stores rows in compact binary form.
+===== Lazy evaluation =====
+Built a filter -> select -> filter query in 20 ms. No job has run yet (it is just a plan).
+===== Execution plan (explain extended) =====
+== Parsed Logical Plan ==
+'Filter ('TotalAmount > 20000)
++- Project [ProductName#18, StoreLocation#20, TotalAmount#513]
+   +- Filter (Category#19 = Electronics)
+      +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#165, UnitPrice#173, TransactionDate#181, (cast(QuantitySold#165 as double) * UnitPrice#173) AS TotalAmount#513]
+         +- Filter (((((isnotnull(ProductName#18) AND isnotnull(Category#19)) AND isnotnull(StoreLocation#20)) AND (QuantitySold#165 > 0)) AND (UnitPrice#173 > cast(0 as double))) AND isnotnull(TransactionDate#181))
+            +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#165, UnitPrice#173, to_date(TransactionDate#23, Some(yyyy-MM-dd), Some(Asia/Calcutta), false) AS TransactionDate#181]
+               +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#165, cast(UnitPrice#22 as double) AS UnitPrice#173, TransactionDate#23]
+                  +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, cast(QuantitySold#21 as int) AS QuantitySold#165, UnitPrice#22, TransactionDate#23]
+                     +- Relation [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] csv
+== Analyzed Logical Plan ==
+ProductName: string, StoreLocation: string, TotalAmount: double
+Filter (TotalAmount#513 > cast(20000 as double))
++- Project [ProductName#18, StoreLocation#20, TotalAmount#513]
+   +- Filter (Category#19 = Electronics)
+      +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#165, UnitPrice#173, TransactionDate#181, (cast(QuantitySold#165 as double) * UnitPrice#173) AS TotalAmount#513]
+         +- Filter (((((isnotnull(ProductName#18) AND isnotnull(Category#19)) AND isnotnull(StoreLocation#20)) AND (QuantitySold#165 > 0)) AND (UnitPrice#173 > cast(0 as double))) AND isnotnull(TransactionDate#181))
+            +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#165, UnitPrice#173, to_date(TransactionDate#23, Some(yyyy-MM-dd), Some(Asia/Calcutta), false) AS TransactionDate#181]
+               +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#165, cast(UnitPrice#22 as double) AS UnitPrice#173, TransactionDate#23]
+                  +- Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, cast(QuantitySold#21 as int) AS QuantitySold#165, UnitPrice#22, TransactionDate#23]
+                     +- Relation [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] csv
+== Optimized Logical Plan ==
+Project [ProductName#18, StoreLocation#20, (cast(QuantitySold#165 as double) * UnitPrice#173) AS TotalAmount#513]
++- Filter (((isnotnull(Category#19) AND isnotnull(QuantitySold#165)) AND isnotnull(UnitPrice#173)) AND ((Category#19 = Electronics) AND ((cast(QuantitySold#165 as double) * UnitPrice#173) > 20000.0)))
+   +- InMemoryRelation [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#165, UnitPrice#173, TransactionDate#181], StorageLevel(disk, memory, deserialized, 1 replicas)
+         +- *(1) Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, cast(QuantitySold#21 as int) AS QuantitySold#165, cast(UnitPrice#22 as double) AS UnitPrice#173, cast(gettimestamp(TransactionDate#23, yyyy-MM-dd, TimestampType, Some(Asia/Calcutta), false) as date) AS TransactionDate#181]
+            +- *(1) Filter (((((((isnotnull(QuantitySold#21) AND isnotnull(UnitPrice#22)) AND isnotnull(ProductName#18)) AND isnotnull(Category#19)) AND isnotnull(StoreLocation#20)) AND (cast(QuantitySold#21 as int) > 0)) AND (cast(UnitPrice#22 as double) > 0.0)) AND isnotnull(cast(gettimestamp(TransactionDate#23, yyyy-MM-dd, TimestampType, Some(Asia/Calcutta), false) as date)))
+               +- FileScan csv [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] Batched: false, DataFilters: [isnotnull(QuantitySold#21), isnotnull(UnitPrice#22), isnotnull(ProductName#18), isnotnull(Catego..., Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/E:/Dikshant/SEM-5/BDA Lab/assignment-2/data/sales.csv], PartitionFilters: [], PushedFilters: [IsNotNull(QuantitySold), IsNotNull(UnitPrice), IsNotNull(ProductName), IsNotNull(Category), IsNo..., ReadSchema: struct<TransactionID:string,ProductName:string,Category:string,StoreLocation:string,QuantitySold:...
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Project [ProductName#18, StoreLocation#20, (cast(QuantitySold#165 as double) * UnitPrice#173) AS TotalAmount#513]
+   +- Filter ((((isnotnull(Category#19) AND isnotnull(QuantitySold#165)) AND isnotnull(UnitPrice#173)) AND (Category#19 = Electronics)) AND ((cast(QuantitySold#165 as double) * UnitPrice#173) > 20000.0))
+      +- InMemoryTableScan [Category#19, ProductName#18, QuantitySold#165, StoreLocation#20, UnitPrice#173], [isnotnull(Category#19), isnotnull(QuantitySold#165), isnotnull(UnitPrice#173), (Category#19 = Electronics), ((cast(QuantitySold#165 as double) * UnitPrice#173) > 20000.0)]
+            +- InMemoryRelation [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, QuantitySold#165, UnitPrice#173, TransactionDate#181], StorageLevel(disk, memory, deserialized, 1 replicas)
+                  +- *(1) Project [TransactionID#17, ProductName#18, Category#19, StoreLocation#20, cast(QuantitySold#21 as int) AS QuantitySold#165, cast(UnitPrice#22 as double) AS UnitPrice#173, cast(gettimestamp(TransactionDate#23, yyyy-MM-dd, TimestampType, Some(Asia/Calcutta), false) as date) AS TransactionDate#181]
+                     +- *(1) Filter (((((((isnotnull(QuantitySold#21) AND isnotnull(UnitPrice#22)) AND isnotnull(ProductName#18)) AND isnotnull(Category#19)) AND isnotnull(StoreLocation#20)) AND (cast(QuantitySold#21 as int) > 0)) AND (cast(UnitPrice#22 as double) > 0.0)) AND isnotnull(cast(gettimestamp(TransactionDate#23, yyyy-MM-dd, TimestampType, Some(Asia/Calcutta), false) as date)))
+                        +- FileScan csv [TransactionID#17,ProductName#18,Category#19,StoreLocation#20,QuantitySold#21,UnitPrice#22,TransactionDate#23] Batched: false, DataFilters: [isnotnull(QuantitySold#21), isnotnull(UnitPrice#22), isnotnull(ProductName#18), isnotnull(Catego..., Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/E:/Dikshant/SEM-5/BDA Lab/assignment-2/data/sales.csv], PartitionFilters: [], PushedFilters: [IsNotNull(QuantitySold), IsNotNull(UnitPrice), IsNotNull(ProductName), IsNotNull(Category), IsNo..., ReadSchema: struct<TransactionID:string,ProductName:string,Category:string,StoreLocation:string,QuantitySold:...
+In the optimized plan, Catalyst has merged the two filters into one and pushed them down,
+and column pruning reads only the columns that are needed.
+count() action ran the job in 183 ms -> 26 rows
+Spark UI at http://localhost:4040 for 60 seconds

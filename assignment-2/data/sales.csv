@@ -1,0 +1,201 @@
+TransactionID,ProductName,Category,StoreLocation,QuantitySold,UnitPrice,TransactionDate
+T0001,Laptop,Electronics,Delhi,3,55000,2026-04-08
+T0002,Bluetooth Speaker,Electronics,Mumbai,1,3500,2026-10-14
+T0003,Laptop,Electronics,Chennai,2,55000,2026-04-17
+T0004,Bluetooth Speaker,Electronics,Delhi,2,3500,2026-09-14
+T0005,Dinner Set,Home & Kitchen,Delhi,3,2400,2026-01-25
+T0006,Pressure Cooker,Home & Kitchen,Bengaluru,3,1800,2026-03-07
+T0007,Laptop,Electronics,Bengaluru,4,55000,2026-02-12
+T0008,Scala Programming,Books,,1,650,2026-08-18
+T0009,Mixer Grinder,Home & Kitchen,Kolkata,5,3200,2026-05-27
+T0010,Scala Programming,Books,Mumbai,5,650,2026-04-23
+T0011,Smartphone,Electronics,Delhi,3,22000,2026-02-28
+T0012,Smartwatch,Electronics,Bengaluru,3,8000,2026-08-21
+T0013,Jacket,Clothing,Bengaluru,3,2999,2026-04-22
+T0014,Bluetooth Speaker,Electronics,Delhi,2,3500,2026-09-24
+T0015,Sneakers,Clothing,Kolkata,4,3499,2026-05-21
+T0016,Data Science Handbook,Books,Mumbai,3,799,2026-01-08
+T0017,Tea 250g,Groceries,Chennai,5,280,2026-02-07
+T0018,Olive Oil 1L,Groceries,Kolkata,11,899,2026-08-13
+T0019,Mixer Grinder,Home & Kitchen,Kolkata,3,3200,2026-03-08
+T0020,Novel,Books,Chennai,,350,2026-10-14
+T0021,Pressure Cooker,Home & Kitchen,Pune,2,1800,2026-03-17
+T0022,Laptop,Electronics,Delhi,1,55000,2026-03-21
+T0023,Dinner Set,Home & Kitchen,Chennai,1,2400,2026-07-13
+T0024,Dinner Set,Home & Kitchen,Mumbai,3,2400,2026-09-28
+T0025,Bluetooth Speaker,Electronics,Bengaluru,3,3500,2026-06-04
+T0026,Mixer Grinder,Home & Kitchen,Kolkata,4,3200,2026-01-24
+T0027,Olive Oil 1L,Groceries,Kolkata,9,899,2026-02-28
+T0028,Olive Oil 1L,Groceries,Delhi,3,899,2026-06-25
+T0029,Novel,Books,Pune,1,350,2026-10-11
+T0030,Laptop,Electronics,Mumbai,3,55000,2026-05-08
+T0031,T-Shirt,Clothing,Mumbai,1,599,2026-08-27
+T0032,Data Science Handbook,Books,Delhi,2,799,2026-08-18
+T0033,Tea 250g,Groceries,Kolkata,4,280,2026-09-25
+T0034,Jacket,Clothing,Chennai,4,,2026-06-15
+T0035,Mixer Grinder,Home & Kitchen,Bengaluru,2,3200,2026-04-03
+T0036,Bluetooth Speaker,Electronics,Delhi,5,3500,2026-04-19
+T0037,Laptop,Electronics,Mumbai,1,55000,2026-04-03
+T0038,Rice 5kg,Groceries,Kolkata,9,450,2026-04-09
+T0039,Mixer Grinder,Home & Kitchen,Chennai,5,3200,2026-03-24
+T0040,Scala Programming,Books,Pune,2,650,2026-08-26
+T0041,T-Shirt,Clothing,Pune,1,599,2026-07-12
+T0042,Pressure Cooker,Home & Kitchen,Pune,1,1800,2026-02-02
+T0043,Rice 5kg,Groceries,Chennai,4,450,2026-04-07
+T0044,Mixer Grinder,Home & Kitchen,Pune,4,3200,2026-03-09
+T0045,T-Shirt,Clothing,Mumbai,4,599,2026-09-04
+T0046,Data Science Handbook,Books,Pune,1,799,2026-04-06
+T0047,Pressure Cooker,Home & Kitchen,Delhi,2,1800,2026-07-02
+T0048,Mixer Grinder,Home & Kitchen,Pune,4,3200,2026-05-26
+T0049,Tea 250g,Groceries,Kolkata,-2,280,2026-09-22
+T0050,Mixer Grinder,Home & Kitchen,Mumbai,2,3200,2026-05-07
+T0051,Novel,Books,Bengaluru,5,350,2026-01-24
+T0052,Laptop,Electronics,Chennai,5,55000,2026-08-17
+T0053,T-Shirt,Clothing,Delhi,5,599,2026-02-28
+T0054,Bluetooth Speaker,Electronics,Mumbai,1,3500,2026-04-13
+T0055,Data Science Handbook,Books,Chennai,5,799,2026-10-02
+T0056,Smartwatch,Electronics,Bengaluru,5,8000,2026-10-17
+T0057,Olive Oil 1L,Groceries,Bengaluru,11,899,2026-06-08
+T0058,Mixer Grinder,Home & Kitchen,Mumbai,3,3200,2026-08-11
+T0059,Smartwatch,Electronics,Mumbai,5,8000,2026-10-04
+T0060,Data Science Handbook,Books,Bengaluru,5,799,2026-05-05
+T0061,Smartphone,Electronics,Pune,3,22000,2026-05-06
+T0062,,Books,Kolkata,3,350,2026-10-26
+T0063,Data Science Handbook,Books,Mumbai,5,799,2026-05-22
+T0064,Jacket,Clothing,Chennai,1,2999,2026-02-24
+T0065,Jacket,Clothing,Kolkata,3,2999,2026-10-07
+T0066,Olive Oil 1L,Groceries,Pune,11,899,2026-05-17
+T0067,Rice 5kg,Groceries,Bengaluru,2,450,2026-07-27
+T0068,Laptop,Electronics,Bengaluru,3,55000,2026-03-21
+T0069,Sneakers,Clothing,Mumbai,5,3499,2026-07-18
+T0070,Laptop,Electronics,Bengaluru,2,55000,2026-09-02
+T0071,Novel,Books,Mumbai,2,350,2026-07-05
+T0072,Coffee 500g,Groceries,Kolkata,1,650,2026-06-07
+T0073,T-Shirt,Clothing,Pune,3,599,2026-09-28
+T0074,Novel,Books,Delhi,2,350,2026-04-28
+T0075,Sneakers,Clothing,Bengaluru,1,3499,2026-03-24
+T0076,Dinner Set,Home & Kitchen,Kolkata,2,2400,2026-05-06
+T0077,Smartwatch,Electronics,Delhi,1,8000,2026-08-08
+T0078,Pressure Cooker,Home & Kitchen,Mumbai,3,-100,2026-04-08
+T0079,Sneakers,Clothing,Mumbai,3,3499,2026-05-28
+T0080,Coffee 500g,Groceries,Kolkata,11,650,2026-09-13
+T0081,Scala Programming,Books,Delhi,1,650,2026-02-09
+T0082,Scala Programming,Books,Pune,1,650,2026-02-20
+T0083,Coffee 500g,Groceries,Mumbai,7,650,2026-10-17
+T0084,Dinner Set,Home & Kitchen,Kolkata,2,2400,2026-05-02
+T0085,Mixer Grinder,Home & Kitchen,Kolkata,5,3200,2026-09-22
+T0086,Jacket,Clothing,Bengaluru,4,2999,2026-02-22
+T0087,Scala Programming,Books,Bengaluru,1,650,2026-05-17
+T0088,Pressure Cooker,Home & Kitchen,Delhi,4,1800,2026-05-18
+T0089,Sneakers,Clothing,Chennai,4,3499,2026-03-20
+T0090,Tea 250g,Groceries,Bengaluru,9,280,2026-01-10
+T0091,Sneakers,Clothing,Bengaluru,5,3499,2026-10-21
+T0092,Pressure Cooker,Home & Kitchen,Pune,4,1800,2026-04-17
+T0093,T-Shirt,Clothing,Kolkata,3,599,2026-09-22
+T0094,Scala Programming,Books,Bengaluru,1,650,2026-04-22
+T0095,Jeans,Clothing,Delhi,2,1499,2026-01-02
+T0096,Dinner Set,Home & Kitchen,Kolkata,1,2400,2026-13-45
+T0097,Data Science Handbook,Books,Delhi,4,799,2026-08-13
+T0098,T-Shirt,Clothing,Delhi,1,599,2026-07-08
+T0099,Scala Programming,Books,Mumbai,1,650,2026-09-08
+T0100,Mixer Grinder,Home & Kitchen,Chennai,4,3200,2026-09-18
+T0101,Tea 250g,Groceries,Chennai,10,280,2026-09-14
+T0102,Mixer Grinder,Home & Kitchen,Delhi,4,3200,2026-08-09
+T0103,Tea 250g,Groceries,Pune,11,280,2026-04-09
+T0104,Headphones,Electronics,Bengaluru,2,2500,2026-05-11
+T0105,Data Science Handbook,Books,Pune,2,799,2026-03-08
+T0106,Jeans,Clothing,Bengaluru,1,1499,2026-07-14
+T0107,Scala Programming,Books,Pune,4,650,2026-01-07
+T0108,Dinner Set,Home & Kitchen,Pune,1,2400,2026-10-13
+T0109,Headphones,Electronics,Pune,3,2500,2026-07-28
+T0110,Novel,Books,Pune,5,350,2026-10-08
+T0111,Jacket,Clothing,Pune,4,2999,2026-08-01
+T0112,Tea 250g,Groceries,Pune,12,280,2026-03-27
+T0113,T-Shirt,Clothing,Kolkata,4,599,2026-10-19
+T0114,Laptop,Electronics,Pune,4,55000,2026-03-28
+T0115,T-Shirt,Clothing,Delhi,3,599,2026-07-11
+T0116,Pressure Cooker,Home & Kitchen,Pune,3,1800,2026-07-09
+T0117,Rice 5kg,Groceries,Chennai,8,450,2026-01-24
+T0118,Headphones,Electronics,Kolkata,2,2500,2026-02-25
+T0119,Laptop,Electronics,Mumbai,2,55000,2026-04-27
+T0120,Data Science Handbook,Books,Kolkata,2,799,2026-03-16
+T0121,Bluetooth Speaker,Electronics,Bengaluru,abc,3500,2026-08-23
+T0122,Olive Oil 1L,Groceries,Kolkata,10,899,2026-10-24
+T0123,Smartphone,Electronics,Mumbai,3,22000,2026-02-19
+T0124,Tea 250g,Groceries,Chennai,7,280,2026-04-03
+T0125,T-Shirt,Clothing,Mumbai,3,599,2026-10-26
+T0126,Data Science Handbook,Books,Kolkata,3,799,2026-09-14
+T0127,Rice 5kg,Groceries,Pune,9,450,2026-06-01
+T0128,Mixer Grinder,Home & Kitchen,Pune,4,3200,2026-06-21
+T0129,Sneakers,Clothing,Bengaluru,2,3499,2026-09-21
+T0130,Novel,Books,Kolkata,4,350,2026-08-14
+T0131,Scala Programming,Books,Mumbai,3,650,2026-04-27
+T0132,Tea 250g,Groceries,Chennai,4,280,2026-08-19
+T0133,Pressure Cooker,Home & Kitchen,Bengaluru,1,1800,2026-08-28
+T0134,Sneakers,Clothing,Bengaluru,2,3499,2026-06-26
+T0135,Coffee 500g,Groceries,Mumbai,10,650,2026-05-18
+T0136,Data Science Handbook,Books,Pune,1,799,2026-04-24
+T0137,Dinner Set,Home & Kitchen,Kolkata,2,2400,2026-08-21
+T0138,Pressure Cooker,Home & Kitchen,Delhi,1,1800,2026-02-10
+T0139,Dinner Set,Home & Kitchen,Chennai,2,2400,2026-05-22
+T0140,Tea 250g,Groceries,Pune,9,280,2026-09-12
+T0141,Scala Programming,Books,Bengaluru,3,650,2026-08-09
+T0142,Olive Oil 1L,Groceries,Mumbai,2,899,2026-04-11
+T0143,Novel,Books,Kolkata,2,350,2026-04-07
+T0144,Pressure Cooker,Home & Kitchen,Bengaluru,5,1800,2026-09-20
+T0145,Smartphone,Electronics,Delhi,3,22000,2026-04-12
+T0146,Rice 5kg,Groceries,Bengaluru,12,450,2026-09-05
+T0147,Laptop,Electronics,Delhi,5,55000,2026-05-23
+T0148,Mixer Grinder,Home & Kitchen,Pune,1,3200,2026-10-10
+T0149,Pressure Cooker,Home & Kitchen,Bengaluru,3,1800,2026-03-02
+T0150,Mixer Grinder,Home & Kitchen,Mumbai,1,3200,2026-07-16
+T0151,Novel,,Chennai,1,350,2026-03-05
+T0152,Rice 5kg,Groceries,Pune,4,450,2026-02-18
+T0153,Novel,Books,Chennai,5,350,2026-04-25
+T0154,Pressure Cooker,Home & Kitchen,Chennai,4,1800,2026-05-28
+T0155,Pressure Cooker,Home & Kitchen,Chennai,5,1800,2026-10-02
+T0156,Smartphone,Electronics,Mumbai,2,22000,2026-05-22
+T0157,Jeans,Clothing,Delhi,2,1499,2026-09-03
+T0158,Smartwatch,Electronics,Bengaluru,4,8000,2026-10-16
+T0159,Smartphone,Electronics,Pune,3,22000,2026-05-23
+T0160,Smartphone,Electronics,Delhi,3,22000,2026-10-22
+T0161,Mixer Grinder,Home & Kitchen,Delhi,5,3200,2026-04-21
+T0162,Olive Oil 1L,Groceries,Bengaluru,2,899,2026-01-06
+T0163,Novel,Books,Mumbai,5,350,2026-05-15
+T0164,Dinner Set,Home & Kitchen,Chennai,3,2400,2026-07-09
+T0165,Scala Programming,Books,Mumbai,4,650,2026-02-20
+T0166,Dinner Set,Home & Kitchen,Mumbai,3,2400,2026-10-09
+T0167,Smartphone,Electronics,Kolkata,5,22000,2026-10-01
+T0168,Rice 5kg,Groceries,Kolkata,3,450,2026-08-17
+T0169,Pressure Cooker,Home & Kitchen,Kolkata,2,1800,2026-10-14
+T0170,Mixer Grinder,Home & Kitchen,Bengaluru,4,3200,2026-06-14
+T0171,Rice 5kg,Groceries,Kolkata,3,450,2026-06-14
+T0172,Pressure Cooker,Home & Kitchen,Pune,4,1800,2026-09-02
+T0173,Headphones,Electronics,Pune,3,2500,2026-06-04
+T0174,Data Science Handbook,Books,Mumbai,5,799,2026-08-14
+T0175,Jacket,Clothing,Pune,5,2999,2026-08-21
+T0176,Smartphone,Electronics,Bengaluru,3,22000,2026-09-05
+T0177,Dinner Set,Home & Kitchen,Kolkata,4,2400,2026-02-01
+T0178,Data Science Handbook,Books,Mumbai,2,799,2026-05-18
+T0179,Scala Programming,Books,Mumbai,1,650,2026-04-27
+T0180,Mixer Grinder,Home & Kitchen,Bengaluru,2,3200,2026-08-23
+T0181,Novel,Books,Pune,3,350,2026-07-27
+T0182,Mixer Grinder,Home & Kitchen,Pune,4,3200,
+T0183,Jeans,Clothing,Pune,1,1499,2026-05-25
+T0184,Coffee 500g,Groceries,Bengaluru,1,650,2026-05-24
+T0185,Novel,Books,Chennai,4,350,2026-03-15
+T0186,Pressure Cooker,Home & Kitchen,Chennai,3,1800,2026-09-25
+T0187,Pressure Cooker,Home & Kitchen,Delhi,3,1800,2026-04-23
+T0188,Scala Programming,Books,Bengaluru,2,650,2026-07-02
+T0189,Dinner Set,Home & Kitchen,Kolkata,4,2400,2026-07-22
+T0190,Sneakers,Clothing,Chennai,1,3499,2026-03-17
+T0191,Rice 5kg,Groceries,Pune,8,450,2026-02-17
+T0192,Smartphone,Electronics,Pune,4,22000,2026-03-03
+T0193,Coffee 500g,Groceries,Mumbai,10,650,2026-07-21
+T0194,Tea 250g,Groceries,Chennai,6,280,2026-08-28
+T0195,Bluetooth Speaker,Electronics,Kolkata,1,3500,2026-04-21
+T0196,Olive Oil 1L,Groceries,Mumbai,12,899,2026-02-14
+T0197,Smartwatch,Electronics,Mumbai,2,8000,2026-05-01
+T0198,Rice 5kg,Groceries,Pune,5,450,2026-06-12
+T0199,Jeans,Clothing,Kolkata,5,1499,2026-07-19
+T0200,Jeans,Clothing,Pune,2,1499,2026-02-20

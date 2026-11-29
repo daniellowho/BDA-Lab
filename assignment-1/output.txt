@@ -1,0 +1,79 @@
+===== All student records =====
+Student(101,Aarav Sharma,CSE,5,88)
+Student(102,Priya Verma,CSE,5,72)
+Student(103,Rohan Gupta,ECE,3,65)
+Student(104,Sneha Iyer,ECE,3,91)
+Student(105,Karan Mehta,ME,5,58)
+Student(106,Ananya Singh,CSE,3,95)
+Student(107,Vikram Rao,IT,5,79)
+Student(108,Neha Joshi,IT,3,84)
+Student(109,Arjun Nair,ME,3,47)
+Student(110,Ishita Das,ECE,5,76)
+Student(111,Rahul Patel,CSE,7,69)
+Student(112,Kavya Reddy,IT,7,92)
+Student(113,Siddharth Jain,ME,7,81)
+Student(114,Pooja Kulkarni,ECE,7,55)
+Student(115,Aditya Kumar,CSE,7,77)
+Student(116,Meera Pillai,IT,5,63)
+Student(117,Harsh Agarwal,ME,5,74)
+Student(118,Riya Banerjee,CSE,3,86)
+Student(119,Nikhil Chauhan,ECE,5,70)
+Student(120,Tanvi Desai,IT,3,89)
+===== Students with marks > 75 =====
+Student(101,Aarav Sharma,CSE,5,88)
+Student(104,Sneha Iyer,ECE,3,91)
+Student(106,Ananya Singh,CSE,3,95)
+Student(107,Vikram Rao,IT,5,79)
+Student(108,Neha Joshi,IT,3,84)
+Student(110,Ishita Das,ECE,5,76)
+Student(112,Kavya Reddy,IT,7,92)
+Student(113,Siddharth Jain,ME,7,81)
+Student(115,Aditya Kumar,CSE,7,77)
+Student(118,Riya Banerjee,CSE,3,86)
+Student(120,Tanvi Desai,IT,3,89)
+===== Total students per department =====
+CSE   -> 6
+ECE   -> 5
+IT    -> 5
+ME    -> 4
+===== Average marks =====
+Average marks of all students: 75.55
+===== Student with highest marks =====
+Student(106,Ananya Singh,CSE,3,95)
+===== Transformations vs Actions =====
+Transformations (lazy, return a new RDD): map, filter, reduceByKey
+Actions (trigger a job, return a value to the driver): collect, count, reduce, mean
+map() returned: MapPartitionsRDD (no job executed yet)
+count() returned: 20 (job executed)
+===== Lazy evaluation =====
+After defining map -> filter -> map, map was called 0 times (nothing ran)
+After collect(), map was called 20 times
+(Aarav Sharma,93)
+(Priya Verma,77)
+(Karan Mehta,63)
+(Vikram Rao,84)
+(Ishita Das,81)
+(Meera Pillai,68)
+(Harsh Agarwal,79)
+(Nikhil Chauhan,75)
+===== DAG lineage of department-wise average (has a shuffle) =====
+(4) MapPartitionsRDD[16] at mapValues at StudentAnalysis.scala:68 []
+ |  ShuffledRDD[15] at reduceByKey at StudentAnalysis.scala:67 []
+ +-(4) MapPartitionsRDD[14] at map at StudentAnalysis.scala:66 []
+    |  MapPartitionsRDD[4] at map at StudentAnalysis.scala:22 []
+    |      CachedPartitions: 4; MemorySize: 2.8 KiB; DiskSize: 0.0 B
+    |  MapPartitionsRDD[3] at map at StudentAnalysis.scala:21 []
+    |  MapPartitionsRDD[2] at filter at StudentAnalysis.scala:20 []
+    |  data/students.csv MapPartitionsRDD[1] at textFile at StudentAnalysis.scala:19 []
+    |  data/students.csv HadoopRDD[0] at textFile at StudentAnalysis.scala:19 []
+CSE   avg = 81.17
+ECE   avg = 71.40
+IT    avg = 81.40
+ME    avg = 65.00
+===== Distribution across partitions =====
+Number of partitions: 4
+Partition 0 -> 4 records: List(101, 102, 103, 104)
+Partition 1 -> 6 records: List(105, 106, 107, 108, 109, 110)
+Partition 2 -> 5 records: List(111, 112, 113, 114, 115)
+Partition 3 -> 5 records: List(116, 117, 118, 119, 120)
+Spark UI (DAG/stages) at http://localhost:4040 for 60 seconds
